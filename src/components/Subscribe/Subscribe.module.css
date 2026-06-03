@@ -1,0 +1,178 @@
+.subscribeSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+.subscribeBox {
+  position: relative;
+  background-color: rgba(223, 215, 249, 0.2); /* #DFD7F9 opacity 20% */
+  border-radius: 129px 20px 20px 20px;
+  padding: 80px 60px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Decorative Elements */
+.plusGrid {
+  position: absolute;
+  bottom: -10px;
+  right: -20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 22px;
+  z-index: 0;
+}
+
+.plusNormal {
+  color: #E5E5E5;
+}
+
+.plusAccent {
+  color: #D0191D;
+}
+
+.circleDecore1 {
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 1px solid rgba(208, 25, 29, 0.1); /* Primary color opacity */
+  z-index: 0;
+}
+
+.circleDecore2 {
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  border: 1px solid rgba(208, 25, 29, 0.1);
+  z-index: 0;
+}
+
+.sendIconWrapper {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-30deg);
+}
+
+.sendIconCircle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #D0191D;
+  opacity: 0.1;
+}
+
+.sendIcon {
+  color: #D0191D;
+  position: relative;
+  z-index: 2;
+  fill: #D0191D;
+}
+
+/* Content */
+.title {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 2.0625rem !important; /* 33px */
+  color: #14183E;
+  max-width: 881px;
+  margin: 0 auto 40px auto !important;
+  position: relative;
+  z-index: 2;
+  line-height: 1.4 !important;
+}
+
+.form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 10px 24px;
+  width: 100%;
+  max-width: 421px;
+  height: 68px;
+}
+
+.inputIcon {
+  color: #39425D;
+  margin-right: 14px;
+}
+
+.input {
+  width: 100%;
+  font-family: 'Montserrat', sans-serif !important;
+  font-size: 0.875rem !important;
+  color: #39425D;
+}
+
+.subscribeBtn {
+  background-color: #e31b23 !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  width: 180px;
+  height: 68px;
+  font-family: 'Open Sans', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 1.0625rem !important; /* 17px */
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: opacity 0.3s ease !important;
+}
+
+.subscribeBtn:hover {
+  opacity: 0.9;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .subscribeBox {
+    padding: 40px 20px;
+    border-radius: 40px 20px 20px 20px;
+  }
+  
+  .title {
+    font-size: 1.5rem !important;
+  }
+  
+  .form {
+    flex-direction: column;
+  }
+  
+  .inputWrapper {
+    max-width: 100%;
+  }
+  
+  .subscribeBtn {
+    width: 100%;
+  }
+}

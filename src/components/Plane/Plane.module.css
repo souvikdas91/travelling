@@ -1,0 +1,13 @@
+.planeContainer {
+  display: inline-block;
+  width: 137px;
+  height: 95px;
+  max-width: 100%;
+  position: relative;
+}
+
+.planeSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

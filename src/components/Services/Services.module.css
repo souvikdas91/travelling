@@ -1,0 +1,214 @@
+.servicesSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  background-color: #ffffff;
+  overflow: visible;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Decorative plus grid - Jadoo template styling */
+.plusGrid {
+  position: absolute;
+  top: 10%;
+  right: 2%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px 24px;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.plusSign {
+  font-family: 'Roboto', 'Inter', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #E5E5E5;
+  line-height: 1;
+}
+
+/* Specific highlight colors on specific plus signs */
+.plusGrid .plusSign:nth-child(1) {
+  color: #FF7152;
+}
+.plusGrid .plusSign:nth-child(10) {
+  color: #6246E5;
+}
+
+.headerBox {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.subtitle {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  color: #D0191D; /* Using brand primary red as category subtitle */
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: 'Volkhov', Georgia, serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #14183E;
+  margin: 0;
+}
+
+.gridContainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.gridItem {
+  display: flex;
+}
+
+.serviceCard {
+  position: relative;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 36px;
+  padding: 45px 30px;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+  cursor: pointer;
+}
+
+/* Soft drop shadow for inactive card on hover */
+.serviceCard:not(.activeCard):hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 30px 60px rgba(0, 0, 0, 0.05);
+  background-color: #ffffff;
+}
+
+/* Active flights card - custom shadows and shapes from Figma */
+.activeCard {
+  background-color: #ffffff;
+  box-shadow: 
+    0px 100px 80px rgba(0, 0, 0, 0.02),
+    0px 38px 25.5px rgba(0, 0, 0, 0.012),
+    0px 20px 13px rgba(0, 0, 0, 0.01),
+    0px 8px 6.5px rgba(0, 0, 0, 0.008),
+    0px 1.8px 3.1px rgba(0, 0, 0, 0.005);
+}
+
+.activeCard:hover {
+  transform: translateY(-8px);
+}
+
+/* Bottom left orange-red background accent block */
+.activeBgAccent {
+  position: absolute;
+  bottom: -28px;
+  left: -28px;
+  width: 100px;
+  height: 100px;
+  background-color: #DF6951;
+  border-radius: 30px 0px 30px 0px;
+  z-index: -1;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.activeCard:hover .activeBgAccent {
+  transform: translate(-6px, 6px) scale(1.05);
+}
+
+.cardContent {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.iconContainer {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconBlob {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50px;
+  height: 48px;
+  background-color: #FFF1DA;
+  border-radius: 18px 8px 18px 8px;
+  z-index: 1;
+  transition: transform 0.4s ease;
+}
+
+.serviceCard:hover .iconBlob {
+  transform: translate(4px, 4px) rotate(10deg);
+}
+
+.iconIcon {
+  position: relative;
+  z-index: 2;
+  color: #14183E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Plane icon needs specific styling and rotation */
+.planeIcon {
+  transform: rotate(-31deg);
+}
+
+.cardTitle {
+  font-family: 'Open Sans', 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #1E1D4C;
+  margin-bottom: 16px !important;
+}
+
+.cardDescription {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #959BAA;
+  margin: 0 !important;
+  max-width: 220px;
+}
+
+/* Responsiveness adjustments */
+@media (min-width: 600px) {
+  .title {
+    font-size: 44px;
+  }
+}
+
+@media (min-width: 900px) {
+  .servicesSection {
+    padding: 100px 0;
+  }
+  
+  .title {
+    font-size: 50px;
+  }
+}

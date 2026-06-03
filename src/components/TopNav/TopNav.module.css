@@ -1,0 +1,212 @@
+.header {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  background-color: transparent;
+  padding: 24px 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+}
+
+.navWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logoLink {
+  text-decoration: none;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.logoText {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  color: #181E4B;
+  line-height: 1;
+}
+
+.logoDot {
+  width: 20px;
+  height: 8px;
+  background-color: #D0191D; /* Brand primary color */
+  position: absolute;
+  bottom: -4px;
+  right: -8px;
+  transform: rotate(-15deg);
+  border-radius: 2px;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navLink {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: #212832;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #D0191D;
+  transition: width 0.3s ease;
+}
+
+.navLink:hover {
+  color: #D0191D;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.signUpBtn {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: #212832;
+  text-decoration: none;
+  padding: 8px 22px;
+  border: 1px solid #212832;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.signUpBtn:hover {
+  background-color: #212832;
+  color: #ffffff;
+  border-color: #212832;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.langSelectContainer {
+  margin-left: 10px;
+}
+
+.langSelect {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: #212832 !important;
+}
+
+.chevronIcon {
+  margin-left: 4px;
+  color: #212832;
+}
+
+/* Mobile styles */
+.menuButton {
+  display: none !important;
+  color: #212832 !important;
+}
+
+.drawerPaper {
+  width: 280px;
+  padding: 24px;
+  background-color: #ffffff !important;
+}
+
+.drawerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.drawerList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.drawerLink {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #212832;
+  text-decoration: none;
+  width: 100%;
+  padding: 8px 0;
+  border-bottom: 1px solid #f5f5f5;
+  transition: color 0.2s ease;
+}
+
+.drawerLink:hover {
+  color: #D0191D;
+}
+
+.drawerBtnWrapper {
+  margin-top: 10px;
+}
+
+.drawerSignUpBtn {
+  display: block;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #e31b23; /* Brand CTA Color */
+  text-align: center;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 5px;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.drawerSignUpBtn:hover {
+  background-color: #b3141a;
+}
+
+.drawerLangWrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.drawerLangLabel {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 16px;
+  color: #5E6282;
+}
+
+.drawerLangSelect {
+  min-width: 80px;
+}
+
+@media (max-width: 900px) {
+  .desktopNav {
+    display: none;
+  }
+  
+  .menuButton {
+    display: inline-flex !important;
+  }
+}

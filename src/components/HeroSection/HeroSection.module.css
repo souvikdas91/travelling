@@ -1,0 +1,7 @@
+.heroWrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background-color: #ffffff; /* Clean professional white background */
+}

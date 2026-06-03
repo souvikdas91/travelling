@@ -1,0 +1,270 @@
+.bookTripSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  background-color: #ffffff;
+  overflow: visible;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+.headerBox {
+  margin-bottom: 40px;
+}
+
+.subtitle {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #5E6282;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: 'Volkhov', serif !important;
+  font-weight: 700 !important;
+  font-size: 3.125rem !important;
+  color: #14183E;
+  margin: 0;
+}
+
+.stepsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.stepItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.iconWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.stepTitle {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  color: #5E6282;
+  margin-bottom: 4px;
+}
+
+.stepDescription {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 1rem !important;
+  color: #84829A;
+  line-height: 1.5;
+}
+
+/* Right Column Visuals */
+.rightColumn {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blurBackground {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background-color: #59B1E6;
+  opacity: 0.3;
+  filter: blur(100px);
+  z-index: 0;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.mainCard {
+  width: 100%;
+  max-width: 370px;
+  background-color: #ffffff;
+  border-radius: 26px;
+  padding: 20px;
+  box-shadow: 0px 1.85px 3.15px rgba(0, 0, 0, 0.005),
+    0px 8.15px 6.5px rgba(0, 0, 0, 0.008),
+    0px 20px 13px rgba(0, 0, 0, 0.01),
+    0px 38.5px 25.5px rgba(0, 0, 0, 0.012),
+    0px 64.8px 46.85px rgba(0, 0, 0, 0.015),
+    0px 100px 80px rgba(0, 0, 0, 0.02);
+  position: relative;
+  z-index: 2;
+}
+
+.cardImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 161px;
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 1.125rem !important;
+  color: #080809;
+  margin-bottom: 12px;
+}
+
+.cardMeta {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+  color: #84829A;
+  margin-bottom: 20px;
+}
+
+.actionIcons {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.actionIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #F5F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #84829A;
+}
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buildingIcon {
+  color: #84829A;
+}
+
+.peopleText {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+  color: #84829A;
+}
+
+/* Floating Card */
+.floatingCard {
+  position: absolute;
+  bottom: 50px;
+  right: -50px;
+  width: 263px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  gap: 16px;
+  box-shadow: 0px 1.85px 3.15px rgba(0, 0, 0, 0.005),
+    0px 8.15px 6.5px rgba(0, 0, 0, 0.008),
+    0px 20px 13px rgba(0, 0, 0, 0.01),
+    0px 38.5px 25.5px rgba(0, 0, 0, 0.012),
+    0px 64.8px 46.85px rgba(0, 0, 0, 0.015),
+    0px 100px 80px rgba(0, 0, 0, 0.02);
+  z-index: 3;
+}
+
+.floatingImageWrapper {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.floatingContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.floatingSubtext {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 0.875rem !important;
+  color: #84829A;
+  margin-bottom: 4px;
+}
+
+.floatingTitle {
+  font-family: 'Poppins', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 1.125rem !important;
+  color: #080809;
+  margin-bottom: 12px;
+}
+
+.floatingProgressText {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 0.875rem !important;
+  color: #080809;
+  margin-bottom: 6px;
+}
+
+.floatingProgressText span {
+  color: #8A79DF;
+  font-weight: 700;
+}
+
+.progressBar {
+  width: 100%;
+  height: 5px;
+  background-color: #F5F5F5;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: #8A79DF;
+  border-radius: 30px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.25rem !important;
+  }
+  
+  .floatingCard {
+    right: 0;
+    bottom: -20px;
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
